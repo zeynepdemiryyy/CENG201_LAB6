@@ -4,7 +4,7 @@
 
 - **Name:** SAFİYE ZEYNEP DEMİRYÜLEK
 - **Student ID:** 240440010
-- **Date:** 28/12/2026
+- **Date:** 23/11/2026
 
 # Exercise 1 – Section D: Browser History Analysis
 
